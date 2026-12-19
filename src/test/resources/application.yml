@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:saas;DB_CLOSE_DELAY=-1;MODE=PostgreSQL
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  flyway:
+    enabled: false
+  data:
+    redis:
+      host: localhost
+      port: 6399
+      timeout: 200ms
+app:
+  jwt-secret: test-secret-test-secret-test-secret-123456
+  cors-origins: http://localhost:5175
+  demo-seed-enabled: false
