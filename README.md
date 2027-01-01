@@ -35,7 +35,7 @@ flowchart LR
 需要 Docker：
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/AnakinYen0329/saas-task-platform.git
 cd saas-task-platform
 cp .env.example .env   # 改 JWT_SECRET
 docker compose up --build
